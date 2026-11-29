@@ -207,3 +207,5 @@ https://live-us1.thaimomo.com/live-as/chThaipbshd-2/playlist.m3u8
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 #EXTINF:-1 tvg-id="WION" group-title="Asia",WION
 http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8
+#EXTINF:-1 tvg-id="BernamaTV" group-title="Malaysia",Bernama TV (YouTube)
+https://www.youtube.com/watch?v=38qPXJkTxug
