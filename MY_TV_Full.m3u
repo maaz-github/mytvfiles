@@ -21,6 +21,84 @@ https://cdn.qd.je/163189.php?id=aec
 https://cdn.qd.je/163189.php?id=aod
 #EXTINF:-1 tvg-id="AstroHuaHeeDai" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroHuaHeeDai_2024.png" group-title="Astro",Astro Hua Hee Dai FHD
 https://cdn.qd.je/163189.php?id=hxt
+#EXTINF:-1 tvg-id="AstroArena" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroArena_2024.png" group-title="Astro",Astro Arena HD
+http://tv.cloudcdn.me:80/live.ts?channelId=93729&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroArena_2024.png" group-title="Astro",Astro Arena 2 HD
+http://tv.cloudcdn.me:80/live.ts?channelId=132148&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroArenaBola" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroArenaBola_2024.png" group-title="Astro",Astro Arena Bola HD
+http://tv.cloudcdn.me:80/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroArenaBola2" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroArenaBola2_2024.png" group-title="Astro",Astro Arena Bola 2 HD
+http://tv.cloudcdn.me:80/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroAura" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroAura_2024.png" group-title="Astro",Astro Aura HD
+http://tv.cloudcdn.me:80/live.ts?channelId=132149&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroBadminton" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroBadminton_2024.png" group-title="Astro",Astro Badminton HD
+http://tv.cloudcdn.me:80/live.ts?channelId=133049&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroBadminton_2024.png" group-title="Astro",Astro Badminton 2 HD
+http://tv.cloudcdn.me:80/live.ts?channelId=133050&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroBoo" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroBoo_2024.png" group-title="Astro",Astro Boo HD
+http://tv.cloudcdn.me:80/live.ts?channelId=133064&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroCeria" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCeria_2024.png" group-title="Astro",Astro Ceria HD
+http://tv.cloudcdn.me:80/live.ts?channelId=93762&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroCitra" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" group-title="Astro",Astro Citra HD
+http://tv.cloudcdn.me:80/live.ts?channelId=132150&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCricket_2024.png" group-title="Astro",Astro Cricket HD
+http://tv.cloudcdn.me:80/live.ts?channelId=128494&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroFAMTime" group-title="Astro",Astro FAM Time HD
+http://tv.cloudcdn.me:80/live.ts?channelId=133052&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroFootball" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroFootball_2024.png" group-title="Astro",Astro Football HD
+http://tv.cloudcdn.me:80/live.ts?channelId=93742&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroGrandstand_2024.png" group-title="Astro",Astro Global Trekker HD
+http://tv.cloudcdn.me:80/live.ts?channelId=133053&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroGrandstand" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroGrandstand_2024.png" group-title="Astro",Astro Grandstand HD
+http://tv.cloudcdn.me:80/live.ts?channelId=93741&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroOasis" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroOasis_2024.png" group-title="Astro",Astro Oasis HD
+http://tv.cloudcdn.me:80/live.ts?channelId=93735&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroPremierLeague2" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" group-title="Astro",Astro Premier League 2 HD
+http://tv.cloudcdn.me:80/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroPrima" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" group-title="Astro",Astro Prima HD
+http://tv.cloudcdn.me:80/live.ts?channelId=93734&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroRania" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRania_2024.png" group-title="Astro",Astro Rania HD
+http://tv.cloudcdn.me:80/live.ts?channelId=132151&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroRia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRia_2024.png" group-title="Astro",Astro Ria HD
+http://tv.cloudcdn.me:80/live.ts?channelId=132152&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroQJ" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroQJ_2024.png" group-title="Astro",Astro QJ HD
+http://tv.cloudcdn.me:80/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroShowcase" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroShowcase_2024.png" group-title="Astro",Astro Showcase HD
+http://tv.cloudcdn.me:80/live.ts?channelId=133044&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroSportsPlus" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroSportsPlus_2024.png" group-title="Astro",Astro Sports Plus HD
+http://tv.cloudcdn.me:80/live.ts?channelId=133122&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroThangathirai" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroThangathirai_2024.png" group-title="Astro",Astro Thangathirai HD
+http://tv.cloudcdn.me:80/live.ts?channelId=133061&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroTutorTV" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroTutorTV_2024.png" group-title="Astro",Astro Tutor TV HD
+http://tv.cloudcdn.me:80/live.ts?channelId=132153&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroVaanavil" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroVaanavil_2024.png" group-title="Astro",Astro Vaanavil HD
+http://tv.cloudcdn.me:80/live.ts?channelId=132154&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroVellithirai" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroVellithirai_2024.png" group-title="Astro",Astro Vellithirai HD
+http://tv.cloudcdn.me:80/live.ts?channelId=133056&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroVinmeen" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroVinmeen_2024.png" group-title="Astro",Astro Vinmeen HD
+http://tv.cloudcdn.me:80/live.ts?channelId=133060&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png" group-title="Astro",Astro First HD
+https://8.fast.hidns.vip/163189/lhdy
+#EXTINF:-1 tvg-id="TV3" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-08/7c4b2443678d05d7f2032e5519eec970.png" group-title="Malaysia",TV3
+http://tv.cloudcdn.me:80/live.ts?channelId=93776&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="TV9" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/3adc723d4576cb0b512751fe4073c326.png" group-title="Malaysia",TV9
+http://tv.cloudcdn.me:80/live.ts?channelId=93777&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="NTV7" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/b92ffe0e329e6808620cf9b9f92f1523.png" group-title="Malaysia",NTV7
+http://tv.cloudcdn.me:80/live.ts?channelId=93771&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="TVS" tvg-logo="http://linear-poster.astro.com.my/prod/logo/TVS.png" group-title="Malaysia",TVS (TV Sarawak)
+http://tv.cloudcdn.me:80/live.ts?channelId=132173&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="TVAlhijrah" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/7bcedbeb3814000d4e785498f51b2099.png" group-title="Malaysia",TV Al Hijrah
+http://tv.cloudcdn.me:80/live.ts?channelId=93778&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 group-title="sooka FAST",sooka FAST 8
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_8/dash.mpd
+#EXTINF:-1 group-title="sooka FAST",sooka FAST 9
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_9/dash.mpd
+#EXTINF:-1 group-title="sooka FAST",sooka FAST 10
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_10/dash.mpd
+#EXTINF:-1 group-title="sooka FAST",sooka FAST 11
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_11/dash.mpd
+#EXTINF:-1 group-title="sooka FAST",sooka FAST 12
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_12/dash.mpd
 #EXTINF:-1 tvg-id="8TV" tvg-logo="http://linear-poster.astro.com.my/prod/logo/8TV_v1.png" group-title="Malaysia",8TV
 https://cdn.qd.je/163189.php?id=8tv
 #EXTINF:-1 tvg-id="AstroAwani" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroAwani_2024.png" group-title="Astro",Astro Awani HD (Global)
