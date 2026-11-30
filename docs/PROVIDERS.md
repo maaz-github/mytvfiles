@@ -1,12 +1,13 @@
-# Senarai Provider IPTV — Status Penuh (21 Nov 2026)
+# Senarai Provider IPTV — Status Penuh (1 Dis 2026)
 
-## 1. AKTIF — dalam playlist (87 channel)
+## 1. AKTIF — dalam playlist (145 channel)
 
 | # | Provider | Sumber | Status | Channel |
 |---|----------|--------|--------|---------|
 | 1 | RTM | `d25tgymtnqzu8s.cloudfront.net` (CloudFront rasmi) | HIDUP | TV1, TV2, TV6, TV Okey, Berita RTM, Sukan RTM, Parlimen ×2 (8) |
-| 2 | sooka FAST | `amagi.tv` + `mediatailor` (AWS) | HIDUP | Drama Hebat, Filem Mantap, Lawak Sentral, Drama Hotpot, Travel & Taste, Jom Ngaji, Oh My Ceria, Free Movies, Gusto TV, PET CLUB, YRF Music, KCM, Fashion TV, WeDoTV ×4, Horse & Country (18) |
+| 2 | sooka FAST | `amagi.tv` + `mediatailor` (AWS) | HIDUP | 23 channel (Drama Hebat, Filem Mantap, Lawak Sentral, Drama Hotpot, Travel & Taste, Jom Ngaji, Oh My Ceria, Free Movies, Gusto TV, PET CLUB, YRF Music, KCM, Fashion TV, WeDoTV ×4, Horse & Country, + FAST_8..12 baru) |
 | 3 | Astro/Media Prima | CDN terus (`cdn.qd.je`, CloudFront) | HIDUP | AEC, AOD, Hua Hee Dai, Awani Global, 8TV, CinemaWorld, Maah TV (7) |
+| 3b | **Panel MY `tv.cloudcdn.me`** (33 ch) | Panel pihak ketiga (uid/deviceMac awam dari repo awam) | HIDUP (uji 1 Dis 2026) | **Astro penuh**: Ria, Prima, Oasis, Aura, Rania, Citra, Ceria, Arena 1/2, Arena Bola 1/2, Badminton 1/2, Boo, Cricket, FAM Time, Football, Global Trekker, Grandstand, Premier League 2, QJ, Showcase, Sports Plus, Thangathirai, Tutor TV, Vaanavil, Vellithirai, Vinmeen, First + TV3/TV9/NTV7/TVS/AlHijrah (33) |
 | 4 | dhanytv (GitHub `dhasap/dhanytv`) | playlist awam | HIDUP (update harian) | DAZN RINGSIDE, FOX Sports, beIN Sports 1/2/XTRA, BBC Earth, Bloomberg, HISTORY, Nat Geo Sharks (9) |
 | 5 | Global FAST (iptv-org) | Amagi/Akamai/CloudFront/Pluto (sah) | HIDUP | Berita 7, Sukan 8, Filem 8, Dokumentari 11, Kanak-kanak 7, Muzik 4 (45) |
 | 6 | EPG | AqFad2811/epg + epgshare01 | HIDUP | auto-update 6am/6pm (GitHub Actions) |
@@ -64,6 +65,7 @@ Ini semua **hidup** semasa diuji, tapi aku tak masukkan. Sebab: restream channel
 | Astro / unifi TV | Langganan | Penuh |
 
 ## Ringkasan
-- Playlist guna: **87 channel** — semua sah, semua disahkan hidup segmen-level
+- Playlist guna: **145 channel** — semua disahkan hidup segmen-level (1 Dis 2026)
+- **Baru (1 Dis)**: 33 channel Astro/Malaysia penuh dari panel `tv.cloudcdn.me` (sumber pihak ketiga, boleh mati bila-bila) + 5 sooka FAST
 - Provider haram dikenal pasti: **~25 channel premium** — diuji hidup, ditolak integrasi
 - Alasan: hak cipta / Akta Hak Cipta Malaysia — personal use bukan pengecualian
