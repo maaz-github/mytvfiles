@@ -49,8 +49,12 @@ http://tv.cloudcdn.me:80/live.ts?channelId=133060&uid=10223&deviceMac=00:1A:79:0
 http://tv.cloudcdn.me:80/live.ts?channelId=133056&uid=10223&deviceMac=00:1A:79:07:07:43
 #EXTINF:-1 tvg-id="AstroThangathirai" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroThangathirai_2024.png" tvg-chno="241" group-title="Astro Tamil",Astro Thangathirai HD
 http://tv.cloudcdn.me:80/live.ts?channelId=133061&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroArena" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroArena_2024.png" tvg-chno="801" group-title="Astro Sukan",Astro Arena HD
+http://tv.cloudcdn.me:80/live.ts?channelId=93729&uid=10223&deviceMac=00:1A:79:07:07:43
 #EXTINF:-1 tvg-id="AstroArenaBola" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroArenaBola_2024.png" tvg-chno="803" group-title="Astro Sukan",Astro Arena Bola HD
 http://tv.cloudcdn.me:80/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="AstroArenaBola2" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroArenaBola2_2024.png" tvg-chno="804" group-title="Astro Sukan",Astro Arena Bola 2 HD
+http://tv.cloudcdn.me:80/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:07:43
 #EXTINF:-1 tvg-id="AstroGrandstand" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroGrandstand_2024.png" tvg-chno="810" group-title="Astro Sukan",Astro Grandstand HD
 http://tv.cloudcdn.me:80/live.ts?channelId=93741&uid=10223&deviceMac=00:1A:79:07:07:43
 #EXTINF:-1 tvg-id="AstroPremierLeague2" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png" tvg-chno="812" group-title="Astro Sukan",Astro Premier League 2 HD
