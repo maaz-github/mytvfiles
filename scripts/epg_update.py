@@ -90,6 +90,43 @@ def main() -> int:
     print(f"MERGED sg: +{nch}ch +{npr}prog")
 
     m3u = open(os.path.join(root_dir, "MY_TV_Full.m3u"), encoding="utf-8").read()
+    # --- FAST/global guides (matthuisman i.mjh.nz): Pluto, Samsung, Plex, Roku, Tubi ---
+    # Channel ids from these guides are used directly as tvg-id in the playlist,
+    # so any id present in both is pulled in automatically.
+    MJH = {
+        "PlutoTV": "https://i.mjh.nz/PlutoTV/all.xml.gz",
+        "SamsungTVPlus": "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
+        "Plex": "https://i.mjh.nz/Plex/all.xml.gz",
+        "Roku": "https://i.mjh.nz/Roku/all.xml.gz",
+        "Tubi": "https://i.mjh.nz/Tubi/all.xml.gz",
+    }
+    mjh_ids = set(re.findall(r'tvg-id="([^"]+)"', m3u)) - {""}
+    done = {c.get("id") for c in root.findall("channel")}
+    root_append = root.append
+    for name, url in MJH.items():
+        try:
+            t = ET.fromstring(extract(fetch(name, url)))
+        except Exception as e:
+            print(f"WARN: mjh {name} failed (optional): {e}")
+            continue
+        has_prog = {p.get("channel") for p in t.findall("programme")}
+        orph = has_prog - {c.get("id") for c in t.findall("channel")}
+        if orph:
+            print(f"WARN: mjh {name} has {len(orph)} orphan refs, skipping")
+            continue
+        addset = (has_prog & mjh_ids) - done
+        if not addset:
+            continue
+        npr = 0
+        for c in t.findall("channel"):
+            if c.get("id") in addset:
+                root_append(c)
+        for p in t.findall("programme"):
+            if p.get("channel") in addset:
+                root_append(p); npr += 1
+        done |= addset
+        print(f"MJH {name}: +{len(addset)}ch +{npr}prog")
+
     m3u_ids = set(re.findall(r'tvg-id="([^"]+)"', m3u)) - {""}
     done = {c.get("id") for c in root.findall("channel")}
     for name in ["epg", "sooka", "unifitv", "rtmklik"]:
