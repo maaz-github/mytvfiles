@@ -218564,6 +218564,411 @@
     <episode-num system="xmltv_ns">2025.242.</episode-num>
     <episode-num system="original-air-date">2026-12-06</episode-num>
   </programme>
+  <channel id="FSN">
+    <display-name>FOX SPORTS NEWS</display-name>
+    <icon src="https://watch.foxtel.com.au/app/imageHelper.php?id=256571:206:CHANNEL:IMAGE:png&amp;w=400" />
+    <lcn>500</lcn>
+  </channel>
+  <programme channel="FSN" start="20261013103438 +0000" stop="20261013120438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261013120438 +0000" stop="20261013133438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261013133438 +0000" stop="20261013150438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261013150438 +0000" stop="20261013163438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261013163438 +0000" stop="20261013180438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261013180438 +0000" stop="20261013193438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261013193438 +0000" stop="20261013210438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261013210438 +0000" stop="20261013223438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261013223438 +0000" stop="20261014000438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261014000438 +0000" stop="20261014013438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261014013438 +0000" stop="20261014030438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261014030438 +0000" stop="20261014043438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261014043438 +0000" stop="20261014060438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261014060438 +0000" stop="20261014073438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261014073438 +0000" stop="20261014090438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261014090438 +0000" stop="20261014103438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261014103438 +0000" stop="20261014120438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261014120438 +0000" stop="20261014133438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261014133438 +0000" stop="20261014150438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261014150438 +0000" stop="20261014163438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261014163438 +0000" stop="20261014180438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261014180438 +0000" stop="20261014193438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261014193438 +0000" stop="20261014210438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261014210438 +0000" stop="20261014223438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261014223438 +0000" stop="20261015000438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261015000438 +0000" stop="20261015013438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261015013438 +0000" stop="20261015030438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261015030438 +0000" stop="20261015043438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261015043438 +0000" stop="20261015060438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261015060438 +0000" stop="20261015073438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261015073438 +0000" stop="20261015090438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261015090438 +0000" stop="20261015103438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261015103438 +0000" stop="20261015120438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261015120438 +0000" stop="20261015133438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261015133438 +0000" stop="20261015150438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261015150438 +0000" stop="20261015163438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261015163438 +0000" stop="20261015180438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261015180438 +0000" stop="20261015193438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261015193438 +0000" stop="20261015210438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261015210438 +0000" stop="20261015223438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261015223438 +0000" stop="20261016000438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261016000438 +0000" stop="20261016013438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261016013438 +0000" stop="20261016030438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261016030438 +0000" stop="20261016043438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261016043438 +0000" stop="20261016060438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261016060438 +0000" stop="20261016073438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261016073438 +0000" stop="20261016090438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261016090438 +0000" stop="20261016103438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261016103438 +0000" stop="20261016120438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261016120438 +0000" stop="20261016133438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261016133438 +0000" stop="20261016150438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261016150438 +0000" stop="20261016163438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261016163438 +0000" stop="20261016180438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261016180438 +0000" stop="20261016193438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261016193438 +0000" stop="20261016210438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261016210438 +0000" stop="20261016223438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261016223438 +0000" stop="20261017000438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261017000438 +0000" stop="20261017013438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261017013438 +0000" stop="20261017030438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261017030438 +0000" stop="20261017043438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261017043438 +0000" stop="20261017060438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261017060438 +0000" stop="20261017073438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261017073438 +0000" stop="20261017090438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261017090438 +0000" stop="20261017103438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261017103438 +0000" stop="20261017120438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261017120438 +0000" stop="20261017133438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261017133438 +0000" stop="20261017150438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261017150438 +0000" stop="20261017163438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261017163438 +0000" stop="20261017180438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261017180438 +0000" stop="20261017193438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261017193438 +0000" stop="20261017210438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261017210438 +0000" stop="20261017223438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261017223438 +0000" stop="20261018000438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261018000438 +0000" stop="20261018013438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261018013438 +0000" stop="20261018030438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261018030438 +0000" stop="20261018043438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261018043438 +0000" stop="20261018060438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261018060438 +0000" stop="20261018073438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261018073438 +0000" stop="20261018090438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
+  <programme channel="FSN" start="20261018090438 +0000" stop="20261018103438 +0000">
+    <title>No listing available</title>
+    <sub-title>No listing available</sub-title>
+    <category>Unknown</category>
+  </programme>
   <channel id="DW">
     <display-name lang="en">DW English</display-name>
     <icon src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/287_144.png" />

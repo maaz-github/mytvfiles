@@ -101,6 +101,7 @@ def main() -> int:
         "Tubi": "https://i.mjh.nz/Tubi/all.xml.gz",
         "Singtel": "https://i.mjh.nz/Singtel/epg.xml.gz",
         "AU-Perth": "https://i.mjh.nz/au/Perth/epg.xml.gz",
+        "Foxtel": "https://i.mjh.nz/Foxtel/epg.xml.gz",
     }
     mjh_ids = set(re.findall(r'tvg-id="([^"]+)"', m3u)) - {""}
     done = {c.get("id") for c in root.findall("channel")}
