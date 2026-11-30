@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://tinyurl.com/kovak-epg"
+#EXTM3U url-tvg="https://tinyurl.com/242mywty"
 #EXTINF:-1 tvg-id="TV1" tvg-logo="https://rtm-images.glueapi.io/320x0/live_channel/tv1_bckg.png" tvg-chno="101" group-title="Malaysia",TV1
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/manifest.mpd
 #EXTINF:-1 tvg-id="TV2" tvg-logo="https://rtm-images.glueapi.io/320x0/live_channel/tv2_Trans.png" tvg-chno="102" group-title="Malaysia",TV2
