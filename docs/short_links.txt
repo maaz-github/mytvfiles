@@ -1,6 +1,6 @@
 # Kovak TV — short links (hide origin IP + GitHub username in the visible link)
 # updated: 2026-10-21 — hosting PINDAH ke GitHub/jsDelivr SEPENUHNYA. VPS /epg/ retired (404).
-#   playlist 165 ch; EPG ~170 ch (auto 6am/6pm)
+#   playlist 145 ch; EPG 146+ ch (auto 6am/6pm) — 1 Dis 2026: +33 Astro panel +5 FAST
 
 playlist: https://tinyurl.com/kovaktv     -> https://cdn.jsdelivr.net/gh/maaz-github/mytvfiles@main/MY_TV_Full.m3u
 epg:      https://tinyurl.com/kovak-epg   -> https://cdn.jsdelivr.net/gh/maaz-github/mytvfiles@main/EPG_Astro_Malaysia.xml.gz
