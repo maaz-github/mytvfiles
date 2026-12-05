@@ -20,7 +20,7 @@ import xml.etree.ElementTree as ET
 UA = "hermes-agent/epg-update"
 BASE = "https://raw.githubusercontent.com/AqFad2811/epg/master/compressed"
 REQUIRED = ["astro", "singapore"]
-OPTIONAL = ["epg", "sooka", "unifitv", "rtmklik", "shareMY", "shareSG"]
+OPTIONAL = ["epg", "sooka", "unifitv", "rtmklik", "shareMY", "shareSG", "shareAU", "shareUK"]
 
 
 def fetch(name: str, url: str) -> bytes:
@@ -56,7 +56,7 @@ def main() -> int:
             print(f"FATAL: {name} failed: {e}")
             return 1
     for name in OPTIONAL:
-        if name in ("shareMY", "shareSG"):
+        if name.startswith("share"):
             url = f"https://epgshare01.online/epgshare01/epg_ripper_{name[5:]}1.xml.gz"
         else:
             url = f"{BASE}/{name}.xml.gz"
@@ -132,7 +132,7 @@ def main() -> int:
 
     m3u_ids = set(re.findall(r'tvg-id="([^"]+)"', m3u)) - {""}
     done = {c.get("id") for c in root.findall("channel")}
-    for name in ["epg", "sooka", "unifitv", "rtmklik", "shareMY", "shareSG"]:
+    for name in ["epg", "sooka", "unifitv", "rtmklik", "shareMY", "shareSG", "shareAU", "shareUK"]:
         if name not in srcs:
             continue
         t = ET.fromstring(srcs[name])
