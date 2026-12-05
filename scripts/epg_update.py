@@ -154,6 +154,25 @@ def main() -> int:
     missing = m3u_ids - all_ids
     print(f"m3u ids without EPG: {len(missing)} -> {sorted(missing)}")
 
+    # --- normalise every timestamp to MYT (+0800) ---
+    # Players that ignore the "+0000" suffix render aqfad times as if they were
+    # local, shifting the whole grid by 8 h. Shipping +0800 removes the guesswork.
+    import datetime as _dt
+    MY = _dt.timezone(_dt.timedelta(hours=8))
+
+    def _to_my(s):
+        if not s:
+            return s
+        try:
+            return _dt.datetime.strptime(s[:14], "%Y%m%d%H%M%S").replace(
+                tzinfo=_dt.timezone.utc).astimezone(MY).strftime("%Y%m%d%H%M%S +0800")
+        except ValueError:
+            return s
+
+    for p_ in root.findall("programme"):
+        p_.set("start", _to_my(p_.get("start")))
+        p_.set("stop", _to_my(p_.get("stop")))
+
     data = ET.tostring(root, encoding="utf-8", xml_declaration=True)
     with open(os.path.join(root_dir, "EPG_Astro_Malaysia.xml"), "wb") as f:
         f.write(data)
