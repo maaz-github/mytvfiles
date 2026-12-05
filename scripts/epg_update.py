@@ -132,7 +132,7 @@ def main() -> int:
 
     m3u_ids = set(re.findall(r'tvg-id="([^"]+)"', m3u)) - {""}
     done = {c.get("id") for c in root.findall("channel")}
-    for name in ["epg", "sooka", "unifitv", "rtmklik"]:
+    for name in ["epg", "sooka", "unifitv", "rtmklik", "shareMY", "shareSG"]:
         if name not in srcs:
             continue
         t = ET.fromstring(srcs[name])
