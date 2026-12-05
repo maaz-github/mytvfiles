@@ -1,6 +1,6 @@
 # Kovak TV — short links (hide origin IP + GitHub username in the visible link)
 # updated: 2026-10-21 — hosting PINDAH ke GitHub/jsDelivr SEPENUHNYA. VPS /epg/ retired (404).
-#   5 Dis 2026: playlist 137 ch (15 group genre, LCN rasmi), EPG 205 ch / 35,751 prog
+#   5 Dis 2026: playlist 162 ch (15 group genre, LCN rasmi), EPG 206 ch / 35,942 prog
 
 # PAKAI INI (raw.github = sentiasa segar, tiada cache 12j seperti jsDelivr @main):
 playlist: https://tinyurl.com/2bboceyz    -> https://raw.githubusercontent.com/maaz-github/mytvfiles/main/MY_TV_Full.m3u
