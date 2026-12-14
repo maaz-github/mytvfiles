@@ -211915,14 +211915,6 @@
     <display-name>Vevo Hip-Hop</display-name>
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3600002EK_20260303T094219SQUARE.png" />
   </channel>
-  <programme channel="CABC2300019UD" start="20261215012535 +0800" stop="20261215021626 +0800">
-    <title>Built Different</title>
-    <desc>2-year-old Paige Calendine was born without legs and competed at state and national competitions.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3742266507_0_20261109T223209963Z_116_imageprocessorclient-tvplus-linear-6b56cc9f55-d5g9z.jpeg" />
-    <rating>
-      <value>PG-13</value>
-    </rating>
-  </programme>
   <programme channel="CABC2300019UD" start="20261215021626 +0800" stop="20261215040604 +0800">
     <title>The Disappearance of Captain Nairac</title>
     <desc>An ex-IRA member searches for the remains of a British Army captain abducted and killed in 1977.</desc>
@@ -211953,24 +211945,6 @@
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3843077549_0_20261130T223654630Z_116_imageprocessorclient-tvplus-linear-6b56cc9f55-zzrrj.png" />
     <rating>
       <value>PG-13</value>
-    </rating>
-  </programme>
-  <programme channel="CABD1200010LE" start="20261215015012 +0800" stop="20261215022327 +0800">
-    <title>Raymond Blanc's Kitchen Secrets</title>
-    <sub-title>Charcuterie</sub-title>
-    <desc>Raymond Blanc shares his love of the art of charcuterie.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2882535218_1_20260505T220745383Z_94_imageprocessorclient-tvplus-linear-796646965d-v2sx8.jpeg" />
-    <rating>
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme channel="CABD1200010LE" start="20261215022327 +0800" stop="20261215025656 +0800">
-    <title>Raymond Blanc's Kitchen Secrets</title>
-    <sub-title>Spices</sub-title>
-    <desc>Raymond creates dishes inspired by his travels through Asia.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2882535218_1_20260505T220745383Z_94_imageprocessorclient-tvplus-linear-796646965d-v2sx8.jpeg" />
-    <rating>
-      <value>TV-G</value>
     </rating>
   </programme>
   <programme channel="CABD1200010LE" start="20261215025656 +0800" stop="20261215033031 +0800">
@@ -212027,22 +212001,13 @@
       <value>TV-G</value>
     </rating>
   </programme>
-  <programme channel="CABD1200002T9" start="20261215015600 +0800" stop="20261215022201 +0800">
-    <title>Forking Delicious: 100 Iconic Dishes</title>
-    <sub-title>This Sandwich is Defying Gravity</sub-title>
-    <desc>What meals rank in the 70s and how are they related to disco? Let's find out!</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3587252502_0_20261008T110550431Z_42_imageprocessorclient-tvplus-linear-6b56cc9f55-tqrh6.jpeg" />
+  <programme channel="CABD1200010LE" start="20261215083152 +0800" stop="20261215093902 +0800">
+    <title>Rick Stein's Road to Mexico</title>
+    <sub-title>Mexico City to Oaxaca</sub-title>
+    <desc>Rick explores the culture and cuisine of Mexico City, Puebla and the deserts of Oaxaca.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_2882535311_1_20260505T220745383Z_18_imageprocessorclient-tvplus-linear-796646965d-v2sx8.jpeg" />
     <rating>
-      <value>NA</value>
-    </rating>
-  </programme>
-  <programme channel="CABD1200002T9" start="20261215022201 +0800" stop="20261215024803 +0800">
-    <title>Forking Delicious: 100 Iconic Dishes</title>
-    <sub-title>Old Bay and Old Spice Don't Mix</sub-title>
-    <desc>Things get contemptuous as our panel argues over a dish in the 60s. There is no right or wrong, we all win!</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3587252502_0_20261008T110550431Z_42_imageprocessorclient-tvplus-linear-6b56cc9f55-tqrh6.jpeg" />
-    <rating>
-      <value>NA</value>
+      <value>TV-G</value>
     </rating>
   </programme>
   <programme channel="CABD1200002T9" start="20261215024803 +0800" stop="20261215031404 +0800">
@@ -212162,22 +212127,22 @@
       <value>TV-G</value>
     </rating>
   </programme>
-  <programme channel="CABD1700003AY" start="20261215020000 +0800" stop="20261215023000 +0800">
-    <title>Jelly Jamm</title>
-    <sub-title>Queen's Birthday / My Little Queen</sub-title>
-    <desc>Jelly Jamm celebrates music, fun and friendship.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_538013093_0_20240206T093245757Z_113.jpeg" />
+  <programme channel="CABD1200002T9" start="20261215082816 +0800" stop="20261215085616 +0800">
+    <title>Barbecue: Smoke Out</title>
+    <sub-title>The Smoke-Reverse-Seared Cowboy Ribeye</sub-title>
+    <desc>We're cooking Smoked Ribeyes  Steak &amp; Eggs  Carne Asada Tacos  and a Grilled Pork Chop with a Peach Glaze.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3587160123_0_20261008T110550431Z_40_imageprocessorclient-tvplus-linear-6b56cc9f55-tqrh6.jpeg" />
     <rating>
-      <value>TV-PG</value>
+      <value>NA</value>
     </rating>
   </programme>
-  <programme channel="CABD1700003AY" start="20261215023000 +0800" stop="20261215030000 +0800">
-    <title>Jelly Jamm</title>
-    <sub-title>Goomo's Birthday / Jammbo's Many Worlds</sub-title>
-    <desc>Jelly Jamm celebrates music, fun and friendship.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_538013093_0_20240206T093245757Z_113.jpeg" />
+  <programme channel="CABD1200002T9" start="20261215085616 +0800" stop="20261215092416 +0800">
+    <title>Barbecue: Smoke Out</title>
+    <sub-title>Louisiana Style Crawfish Boil</sub-title>
+    <desc>Noah and Kev make a Crawfish Boil  Smoked Crab Legs  Grilled Rainbow Trout  and Red Beans &amp; Rice.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3587160123_0_20261008T110550431Z_40_imageprocessorclient-tvplus-linear-6b56cc9f55-tqrh6.jpeg" />
     <rating>
-      <value>TV-PG</value>
+      <value>NA</value>
     </rating>
   </programme>
   <programme channel="CABD1700003AY" start="20261215030000 +0800" stop="20261215033000 +0800">
@@ -212279,61 +212244,22 @@
       <value>TV-PG</value>
     </rating>
   </programme>
-  <programme channel="CA3400004MA" start="20261215015500 +0800" stop="20261215021500 +0800">
-    <title>ducktv</title>
-    <desc>The learn with ducktv section presents ducktv shows with a strong educational aspect. The episodes of this category teach first concepts, music and art, stimulate imagination and creativity, and develop cognitive skills.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3810495881_0_20261124T013609681Z_32_imageprocessorclient-tvplus-linear-6b56cc9f55-cwddm.jpeg" />
+  <programme channel="CABD1700003AY" start="20261215083000 +0800" stop="20261215090000 +0800">
+    <title>Jelly Jamm</title>
+    <sub-title>Cheating Bracelets / Operation Save Jammbo</sub-title>
+    <desc>Jelly Jamm celebrates music, fun and friendship.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_538013093_0_20240206T093245757Z_113.jpeg" />
     <rating>
-      <value>TV-Y</value>
+      <value>TV-PG</value>
     </rating>
   </programme>
-  <programme channel="CA3400004MA" start="20261215021500 +0800" stop="20261215022000 +0800">
-    <title>Let's Move!</title>
-    <desc>ducktv's let's move! episodes are all about sports, physical exercises and outdoor adventures. This section promotes movement and motor skills, develops basic coordination and a sense of rhythm through exercising.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3810495882_2_20261124T013613644Z_112_imageprocessorclient-tvplus-linear-6b56cc9f55-25wbc.jpeg" />
+  <programme channel="CABD1700003AY" start="20261215090000 +0800" stop="20261215093000 +0800">
+    <title>Jelly Jamm</title>
+    <sub-title>Experiments in Invisibility / Musical Aurora</sub-title>
+    <desc>Jelly Jamm celebrates music, fun and friendship.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_538013093_0_20240206T093245757Z_113.jpeg" />
     <rating>
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme channel="CA3400004MA" start="20261215022000 +0800" stop="20261215023500 +0800">
-    <title>ducktv</title>
-    <sub-title>Favorites</sub-title>
-    <desc>ducktv favorites are the most popular ducktv shows, representing different educational values. Just to name a few, the series Mimo and Bobo develops social skills, Fireteam fosters problem- solving, while Shaping Up promotes shape and color identification.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3810495947_3_20261124T013610409Z_31_imageprocessorclient-tvplus-linear-6b56cc9f55-rhk9l.jpeg" />
-    <rating>
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme channel="CA3400004MA" start="20261215023500 +0800" stop="20261215024000 +0800">
-    <title>ducktv</title>
-    <desc>The learn with ducktv section presents ducktv shows with a strong educational aspect. The episodes of this category teach first concepts, music and art, stimulate imagination and creativity, and develop cognitive skills.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3810495881_0_20261124T013609681Z_32_imageprocessorclient-tvplus-linear-6b56cc9f55-cwddm.jpeg" />
-    <rating>
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme channel="CA3400004MA" start="20261215024000 +0800" stop="20261215025000 +0800">
-    <title>Let's Move!</title>
-    <desc>ducktv's let's move! episodes are all about sports, physical exercises and outdoor adventures. This section promotes movement and motor skills, develops basic coordination and a sense of rhythm through exercising.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3810495882_2_20261124T013613644Z_112_imageprocessorclient-tvplus-linear-6b56cc9f55-25wbc.jpeg" />
-    <rating>
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme channel="CA3400004MA" start="20261215025000 +0800" stop="20261215025500 +0800">
-    <title>ducktv</title>
-    <desc>In each season ducktv presents special seasonal episodes from diverse series. The shows of the seasons on ducktv section promote seasonal activities, reinforces the identification of seasonal characteristics and teach about the cycles of nature.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3810495946_2_20261124T013610570Z_119_imageprocessorclient-tvplus-linear-6b56cc9f55-25wbc.jpeg" />
-    <rating>
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme channel="CA3400004MA" start="20261215025500 +0800" stop="20261215030500 +0800">
-    <title>Bedtime Stories</title>
-    <desc>ducktv's bedtime stories help your child calm down and get ready for bedtime. Soft colors and music, tranquil pacing and the presentation of perfect bedtime routines are all about creating a calm atmosphere in preparation for bed.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3810538265_2_20261124T013613654Z_83_imageprocessorclient-tvplus-linear-6b56cc9f55-25wbc.jpeg" />
-    <rating>
-      <value>TV-Y</value>
+      <value>TV-PG</value>
     </rating>
   </programme>
   <programme channel="CA3400004MA" start="20261215030500 +0800" stop="20261215031500 +0800">
@@ -212616,20 +212542,62 @@
       <value>TV-Y</value>
     </rating>
   </programme>
-  <programme channel="DEBA3300030O1" start="20261215020000 +0800" stop="20261215024500 +0800">
-    <title>HIT 10</title>
-    <desc>The ranking of the top 10 Urban Hits worldwide.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_486558249_0_20231129T142804979Z_1.png" />
+  <programme channel="CA3400004MA" start="20261215081000 +0800" stop="20261215082000 +0800">
+    <title>ducktv</title>
+    <desc>In each season ducktv presents special seasonal episodes from diverse series. The shows of the seasons on ducktv section promote seasonal activities, reinforces the identification of seasonal characteristics and teach about the cycles of nature.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3810495946_2_20261124T013610570Z_119_imageprocessorclient-tvplus-linear-6b56cc9f55-25wbc.jpeg" />
     <rating>
-      <value>8</value>
+      <value>TV-Y</value>
     </rating>
   </programme>
-  <programme channel="DEBA3300030O1" start="20261215024500 +0800" stop="20261215030000 +0800">
-    <title>HITS NON STOP</title>
-    <desc>All the big tunes from around the world.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_486558249_0_20231129T142804979Z_1.png" />
+  <programme channel="CA3400004MA" start="20261215082000 +0800" stop="20261215083000 +0800">
+    <title>ducktv</title>
+    <sub-title>Favorites</sub-title>
+    <desc>ducktv favorites are the most popular ducktv shows, representing different educational values. Just to name a few, the series Mimo and Bobo develops social skills, Fireteam fosters problem- solving, while Shaping Up promotes shape and color identification.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3810495947_3_20261124T013610409Z_31_imageprocessorclient-tvplus-linear-6b56cc9f55-rhk9l.jpeg" />
     <rating>
-      <value>8</value>
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme channel="CA3400004MA" start="20261215083000 +0800" stop="20261215083500 +0800">
+    <title>ducktv</title>
+    <desc>The learn with ducktv section presents ducktv shows with a strong educational aspect. The episodes of this category teach first concepts, music and art, stimulate imagination and creativity, and develop cognitive skills.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3810495881_0_20261124T013609681Z_32_imageprocessorclient-tvplus-linear-6b56cc9f55-cwddm.jpeg" />
+    <rating>
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme channel="CA3400004MA" start="20261215083500 +0800" stop="20261215084500 +0800">
+    <title>ducktv</title>
+    <desc>In each season ducktv presents special seasonal episodes from diverse series. The shows of the seasons on ducktv section promote seasonal activities, reinforces the identification of seasonal characteristics and teach about the cycles of nature.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3810495946_2_20261124T013610570Z_119_imageprocessorclient-tvplus-linear-6b56cc9f55-25wbc.jpeg" />
+    <rating>
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme channel="CA3400004MA" start="20261215084500 +0800" stop="20261215085500 +0800">
+    <title>ducktv</title>
+    <sub-title>Favorites</sub-title>
+    <desc>ducktv favorites are the most popular ducktv shows, representing different educational values. Just to name a few, the series Mimo and Bobo develops social skills, Fireteam fosters problem- solving, while Shaping Up promotes shape and color identification.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3810495947_3_20261124T013610409Z_31_imageprocessorclient-tvplus-linear-6b56cc9f55-rhk9l.jpeg" />
+    <rating>
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme channel="CA3400004MA" start="20261215085500 +0800" stop="20261215090500 +0800">
+    <title>ducktv</title>
+    <desc>The learn with ducktv section presents ducktv shows with a strong educational aspect. The episodes of this category teach first concepts, music and art, stimulate imagination and creativity, and develop cognitive skills.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3810495881_0_20261124T013609681Z_32_imageprocessorclient-tvplus-linear-6b56cc9f55-cwddm.jpeg" />
+    <rating>
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme channel="CA3400004MA" start="20261215090500 +0800" stop="20261215091000 +0800">
+    <title>ducktv</title>
+    <desc>In each season ducktv presents special seasonal episodes from diverse series. The shows of the seasons on ducktv section promote seasonal activities, reinforces the identification of seasonal characteristics and teach about the cycles of nature.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/CA_USQT620324A_3810495946_2_20261124T013610570Z_119_imageprocessorclient-tvplus-linear-6b56cc9f55-25wbc.jpeg" />
+    <rating>
+      <value>TV-Y</value>
     </rating>
   </programme>
   <programme channel="DEBA3300030O1" start="20261215030000 +0800" stop="20261215040000 +0800">
@@ -212686,24 +212654,6 @@
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_486558249_0_20231129T142804979Z_1.png" />
     <rating>
       <value>8</value>
-    </rating>
-  </programme>
-  <programme channel="ES4800002OZ" start="20261215014305 +0800" stop="20261215021209 +0800">
-    <title>Caillou</title>
-    <sub-title>Clementine la Copiona // El Póster de Caillou // La Casita de Jugar</sub-title>
-    <desc>Caillou se da cuenta de que la imitación es a menudo la forma más sincera de halagar a alguien cuando Clementine le copia.// Caillou aprende la importancia de compartir el reconocimiento en el trabajo cuando pide a sus amigos que lo ayuden a...</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1741150945_5_20260401T021338521Z_1_imageprocessorclient-tvplus-linear-74d4c47476-qxmfv.jpeg" />
-    <rating>
-      <value>NA</value>
-    </rating>
-  </programme>
-  <programme channel="ES4800002OZ" start="20261215021209 +0800" stop="20261215024113 +0800">
-    <title>Caillou</title>
-    <sub-title>Ayudando a la Señora Howard // La Diver Carrera de Caillou // La Niña Nueva</sub-title>
-    <desc>Caillou se hace consciente de que la amistad es a menudo la mejor forma de ayudar, cuando la señora Howard se hace un esguince de tobillo.// Caillou aprende que ganar no es lo único importante en una carrera cuando se apunta con el abuelo a una...</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1741150389_0_20260401T021339226Z_130_imageprocessorclient-tvplus-linear-74d4c47476-kvnbl.jpeg" />
-    <rating>
-      <value>NA</value>
     </rating>
   </programme>
   <programme channel="ES4800002OZ" start="20261215024113 +0800" stop="20261215031017 +0800">
@@ -212814,10 +212764,32 @@
       <value>NA</value>
     </rating>
   </programme>
-  <programme channel="ESBA330004121" start="20261215020000 +0800" stop="20261215023000 +0800">
-    <title>Safari+</title>
-    <desc>Ve más allá del safari con Safari+: lo mejor de la vida salvaje.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_1909928887_0_20260606T074030319Z_1_imageprocessorclient-tvplus-linear-66fc4d58c8-htdx9.jpeg" />
+  <programme channel="ES4800002OZ" start="20261215081116 +0800" stop="20261215083635 +0800">
+    <title>Caillou</title>
+    <sub-title>Caillou juega a ser un bebé // Caillou se sube a un avión // Rosie molesta a Caillou // Caillou observa a los pájaros // Caillou y la muñeca</sub-title>
+    <desc>Caillou va con mamá a comprar unos zapatos nuevos. Caillou escoge un par de zapatos para correr rápido. // Caillou viaja en avión por primera vez y todo es una aventura, sobre todo cuando entra a la cabina del avión. // Rosie es un poco pesada...</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1671482652_0_20260304T074232486Z_58_imageprocessorclient-tvplus-linear-85d7d49859-ggck2.jpeg" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme channel="ES4800002OZ" start="20261215083635 +0800" stop="20261215090154 +0800">
+    <title>Caillou</title>
+    <sub-title>Caillou busca a Gilbert // El desayuno sorpresa de Caillou // Caillou pierde un calcetín // Caillou va a trabajar // Caillou se pelea</sub-title>
+    <desc>Caillou juega con Gilbert pero lo pierde repente. Mamá y Caillou lo buscan y lo encuentran durmiendo. // Caillou se levanta pronto y decide hacer el desayuno para todos. No es fácil pero resulta un gran éxito. // Caillou y papá se quedan...</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1671449371_7_20260304T074232823Z_52_imageprocessorclient-tvplus-linear-85d7d49859-2hv8g.jpeg" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme channel="ES4800002OZ" start="20261215090154 +0800" stop="20261215092713 +0800">
+    <title>Caillou</title>
+    <sub-title>Caillou aprende a deslizarse // Caillou pasea al perro // Caillou cuida a Rosie // Caillou está enfermo // La llamada de Caillou</sub-title>
+    <desc>A Caillou le da miedo el tobogán para mayores pero cuando llega papá, lo hacen juntos y se le pasa el miedo. // Caillou pide un cachorrito a papá y mamá pero ellos le dicen que ya tiene una mascota, Gilbert. // Caillou tiene que cuidar de...</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1671449444_5_20260304T074232557Z_84_imageprocessorclient-tvplus-linear-85d7d49859-fz6dc.jpeg" />
+    <rating>
+      <value>NA</value>
+    </rating>
   </programme>
   <programme channel="ESBA330004121" start="20261215023000 +0800" stop="20261215053000 +0800">
     <title>SafariLIVE Amanecer Repetición</title>
@@ -212838,11 +212810,6 @@
     <title>SafariLIVE Atardecer Repetición</title>
     <desc>Si te perdiste el programa EN VIVO, ponte al día aquí con tu safari al atardecer.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_1789911502_0_20260419T164242960Z_72_imageprocessorclient-tvplus-linear-74d4c47476-9297p.jpeg" />
-  </programme>
-  <programme channel="GBBA2200005ZA" start="20261215020938 +0800" stop="20261215030624 +0800">
-    <title>Afghanistan – In Search Of The Lost Buddha's</title>
-    <desc>Westerner David Adams filmed the two largest 3rd century statues of Buddha before they were blown up in 2001.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2434578318_0_20261207T153709047Z_23_imageprocessorclient-tvplus-linear-8768d9877-m9pg7.jpeg" />
   </programme>
   <programme channel="GBBA2200005ZA" start="20261215030624 +0800" stop="20261215031436 +0800">
     <title>Boadicea, The Celtic Warrior</title>
@@ -212877,14 +212844,11 @@
     <desc>Hitler ascends to power, passes Nuremberg Race Laws, seeks Austrian territorial expansion.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_490761644_2_20240425T143531803Z_118.jpeg" />
   </programme>
-  <programme channel="GBBC900015D3" start="20261215020441 +0800" stop="20261215025927 +0800">
-    <title>Faroe Islands</title>
-    <sub-title>A Secret Beauty</sub-title>
-    <desc>The Faroe Islands in the North Atlantic, located in the middle of the Gulf Stream between Scotland and Iceland, are an archipelago of eighteen green volcanic islands where a unique culture has developed over the last thousand years. As direct descendants of the Vikings, the Faroese feel committed to their traditions and hold on to customs, without missing out on the advantages of the modern and globalised world - from archaic hunter and shepherd culture to contemporary art. With the highest birth rate in Europe and the lowest social inequality in the world, the just fifty thousand Faroese are a very special people living on one of the last natural paradises in Europe.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQU352137A_609111394_0_20250129T204857244Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-thm6b.jpeg" />
-    <rating>
-      <value>3</value>
-    </rating>
+  <programme channel="GBBA2200005ZA" start="20261215082513 +0800" stop="20261215092531 +0800">
+    <title>The Hitler Chronicles</title>
+    <sub-title>Blueprint for Dictators</sub-title>
+    <desc>Born in Austria, Hitler experiences rejection, joins Bavarian Army, feels belonging.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_490761644_2_20240425T143531803Z_118.jpeg" />
   </programme>
   <programme channel="GBBC900015D3" start="20261215025927 +0800" stop="20261215035929 +0800">
     <title>Hot Roads</title>
@@ -212940,16 +212904,14 @@
       <value>3</value>
     </rating>
   </programme>
-  <programme channel="INBC2800005X4" start="20261215020000 +0800" stop="20261215023000 +0800">
-    <title>IN DA CLUB</title>
-    <desc>IN DA CLUB</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_2941767245_0_20260519T154216897Z_31_imageprocessorclient-tvplus-linear-65bb79cc48-z9vf7.png" />
-  </programme>
-  <programme channel="INBC2800005X4" start="20261215023000 +0800" stop="20261215030000 +0800">
-    <title>REPEAT</title>
-    <sub-title>NEWSTODAY@9</sub-title>
-    <desc>REPEAT - NEWSTODAY@9</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_2941767245_0_20260519T154216897Z_31_imageprocessorclient-tvplus-linear-65bb79cc48-z9vf7.png" />
+  <programme channel="GBBC900015D3" start="20261215090308 +0800" stop="20261215100359 +0800">
+    <title>15th Meridian East</title>
+    <sub-title>Similarity in Difference - S1 E04</sub-title>
+    <desc>The journey leads from the Norwegian Vesterålen to Chad, the Aeolian Islands and the Polish Giant Mountains. As different as the landscapes and cultures may be, all people are united in their love for their children and their desire to give something to tomorrow's generation.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQU352137A_513498828_0_20241201T214020504Z_34_imageprocessorclient-tvplus-linear-7cd5d896cc-94fcc.jpeg" />
+    <rating>
+      <value>3</value>
+    </rating>
   </programme>
   <programme channel="INBC2800005X4" start="20261215030000 +0800" stop="20261215033000 +0800">
     <title>REPEAT</title>
@@ -213007,22 +212969,15 @@
     <desc>NEWS</desc>
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_2941767245_0_20260519T154216897Z_31_imageprocessorclient-tvplus-linear-65bb79cc48-z9vf7.png" />
   </programme>
-  <programme channel="IN2400006S3" start="20261215020000 +0800" stop="20261215023000 +0800">
-    <title>WION</title>
-    <sub-title>PULSE</sub-title>
-    <desc>A fast-paced bulletin presented in simple language, with the use of most compelling visuals, interviews to capture the pulse of the story</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3544668702_1_20260929T125331770Z_21_imageprocessorclient-tvplus-linear-6b56cc9f55-t5gd9.png" />
-    <rating>
-      <value>NA</value>
-    </rating>
+  <programme channel="INBC2800005X4" start="20261215083000 +0800" stop="20261215090000 +0800">
+    <title>NEWSTRACK REPEAT</title>
+    <desc>NEWSTRACK REPEAT</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_2941767245_0_20260519T154216897Z_31_imageprocessorclient-tvplus-linear-65bb79cc48-z9vf7.png" />
   </programme>
-  <programme channel="IN2400006S3" start="20261215023000 +0800" stop="20261215030000 +0800">
-    <title>GRAVITAS</title>
-    <desc>Channel's flagship show that adds context and a unique perspective to every story that impacts you. A show which converts information into knowledge which people apply and discuss and that touches their lives directly ot indirectly.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3544755277_0_20260929T125331488Z_28_imageprocessorclient-tvplus-linear-6b56cc9f55-lc4sg.png" />
-    <rating>
-      <value>NA</value>
-    </rating>
+  <programme channel="INBC2800005X4" start="20261215090000 +0800" stop="20261215093000 +0800">
+    <title>NEWSTRACK REPEAT</title>
+    <desc>NEWSTRACK REPEAT</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_2941767245_0_20260519T154216897Z_31_imageprocessorclient-tvplus-linear-65bb79cc48-z9vf7.png" />
   </programme>
   <programme channel="IN2400006S3" start="20261215030000 +0800" stop="20261215033000 +0800">
     <title>GRAVITAS</title>
@@ -213116,12 +213071,20 @@
       <value>NA</value>
     </rating>
   </programme>
-  <programme channel="INBA5100022O4" start="20261215010000 +0800" stop="20261215030000 +0800">
-    <title>Balance of Power</title>
-    <desc>Focusing on politics and policies on Capitol Hill, in President Trump's administration, the federal agencies and the courts.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQU352137A_1926213419_0_20250911T201847290Z_1_imageprocessorclient-tvplus-linear-d7c8c765b-wpdbd.jpeg" />
+  <programme channel="IN2400006S3" start="20261215083000 +0800" stop="20261215090000 +0800">
+    <title>RACE TO POWER</title>
+    <desc>Race to power is the world's first daily show that traces the ever-evolving power dynamics in nations around the world.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3544726636_3_20260929T125331577Z_75_imageprocessorclient-tvplus-linear-6b56cc9f55-vlfb7.png" />
     <rating>
-      <value>3</value>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme channel="IN2400006S3" start="20261215090000 +0800" stop="20261215093000 +0800">
+    <title>RACE TO POWER</title>
+    <desc>Race to power is the world's first daily show that traces the ever-evolving power dynamics in nations around the world.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3544726636_3_20260929T125331577Z_75_imageprocessorclient-tvplus-linear-6b56cc9f55-vlfb7.png" />
+    <rating>
+      <value>NA</value>
     </rating>
   </programme>
   <programme channel="INBA5100022O4" start="20261215030000 +0800" stop="20261215060000 +0800">
@@ -213188,15 +213151,21 @@
       <value>3</value>
     </rating>
   </programme>
-  <programme channel="IN8000085E" start="20261215020000 +0800" stop="20261215023000 +0800">
-    <title>Football Stars</title>
-    <desc>Get to know the domestic animals of the biggest names in world football.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_1918580020_3_20250909T151625479Z_72_imageprocessorclient-tvplus-linear-d7c8c765b-57sq7.jpeg" />
+  <programme channel="INBA5100022O4" start="20261215083000 +0800" stop="20261215090000 +0800">
+    <title>LEADERS With Francine Lacqua</title>
+    <desc>Ruth Porat sits down with Francine Lacqua to discuss her role from helping steer Wall Street bailouts to guiding Alphabet's AI investments as Google faces a new era of search.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQU352137A_3851965080_0_20261202T203254099Z_1_imageprocessorclient-tvplus-linear-5c7d889c66-pzzrw.jpeg" />
+    <rating>
+      <value>3</value>
+    </rating>
   </programme>
-  <programme channel="IN8000085E" start="20261215023000 +0800" stop="20261215030000 +0800">
-    <title>Star Rated</title>
-    <desc>Your favourite sports stars observed away from the ground in 'Star Rated'!</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_1918580154_4_20250909T151625685Z_117_imageprocessorclient-tvplus-linear-d7c8c765b-ktlvd.jpeg" />
+  <programme channel="INBA5100022O4" start="20261215090000 +0800" stop="20261215093000 +0800">
+    <title>LEADERS With Francine Lacqua</title>
+    <desc>S02E05 Kaja Kallas was born in Soviet-occupied Estonia and is now vice president of the EU Commission, charged with the union's security. She discusses the future of multilateralism with Francine Lacqua.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQU352137A_965562583_0_20250308T202054396Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-8hdsx.png" />
+    <rating>
+      <value>3</value>
+    </rating>
   </programme>
   <programme channel="IN8000085E" start="20261215030000 +0800" stop="20261215033000 +0800">
     <title>Chill</title>
@@ -213253,6 +213222,16 @@
     <desc>Some incredible action in the Swiss Alps: first stage, the station of Leysin where the best snowboarders of the planet square up for the Nescafe Champs. And Engadin Snow is a festival in Switzerland like no other.</desc>
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_1918591344_3_20250909T151625478Z_64_imageprocessorclient-tvplus-linear-d7c8c765b-57sq7.jpeg" />
   </programme>
+  <programme channel="IN8000085E" start="20261215083000 +0800" stop="20261215090000 +0800">
+    <title>Only Live Once</title>
+    <desc>Only Live Once spends some time with two superstars of BMX. Daniel Dhers and Alex Colbourn talk about what it's like being a professional rider in the FISE World Series.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_2053869480_0_20251018T085733790Z_43_imageprocessorclient-tvplus-linear-76c46fff7-bld52.jpeg" />
+  </programme>
+  <programme channel="IN8000085E" start="20261215090000 +0800" stop="20261215093000 +0800">
+    <title>The Short List</title>
+    <desc>Report on the top 10 athletes who are born jokers.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_1918592305_6_20250909T151617380Z_1_imageprocessorclient-tvplus-linear-d7c8c765b-9xzkm.jpeg" />
+  </programme>
   <programme channel="US100000704" start="20261215013000 +0800" stop="20261215033000 +0800">
     <title>Italian Serie A Soccer</title>
     <desc>From New Balance Arena in Bergamo, Bergamo, Italy.</desc>
@@ -213301,6 +213280,14 @@
       <value>NA</value>
     </rating>
   </programme>
+  <programme channel="US100000704" start="20261215090000 +0800" stop="20261215100000 +0800">
+    <title>90 in 60</title>
+    <desc>EFL Carabao Cup match replay from 28 October 2026.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_2443718617_0_20260121T231049650Z_1_imageprocessorclient-tvplus-linear-584c967455-jtw46.jpeg" />
+    <rating>
+      <value>TV-G</value>
+    </rating>
+  </programme>
   <programme channel="US34000040T" start="20261215015900 +0800" stop="20261215040400 +0800">
     <title>Cornhole</title>
     <desc>The ACL Pro Shootout Series will consist of 8 ACL Pro Shootouts followed by an ACL Pro Shootout Championship. Winners of each ACL Pro Shootout will qualify for the ACL Pro Shootout Championship.</desc>
@@ -213344,10 +213331,11 @@
       <value>NA</value>
     </rating>
   </programme>
-  <programme channel="USBD700013BW" start="20261215000000 +0800" stop="20261215030000 +0800">
-    <title>The Dan Le Batard Show</title>
-    <desc>From the Elser Hotel in Downtown Miami, Dan Le Batard and the gang from the Shipping Container share their unique perspectives on all things sports, pop culture and more.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_3072697704_0_20260618T180520315Z_55_imageprocessorclient-tvplus-linear-75df688c49-wfh5g.jpeg" />
+  <programme channel="US34000040T" start="20261215081900 +0800" stop="20261215091900 +0800">
+    <title>Great American Events</title>
+    <sub-title>IWL Wrestleball 3x3</sub-title>
+    <desc>Special events.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_550757224_1_20241112T165440596Z_19_imageprocessorclient-tvplus-linear-5dc4fd45f6-78slt.jpeg" />
     <rating>
       <value>NA</value>
     </rating>
@@ -213402,20 +213390,12 @@
       <value>NA</value>
     </rating>
   </programme>
-  <programme channel="USBB1900004J9" start="20261215013000 +0800" stop="20261215023000 +0800">
-    <title>Winx Club</title>
-    <desc>Winx Club is a fantasy saga revolving around six fairies and their adventures. The protagonists Bloom, Stella,</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_537004111_0_20240107T235731541Z_106.jpeg" />
+  <programme channel="USBD700013BW" start="20261215090000 +0800" stop="20261215100000 +0800">
+    <title>Football America</title>
+    <desc>DraftKings Network</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_1800481800_1_20250806T010252149Z_54_imageprocessorclient-tvplus-linear-d7c8c765b-6c524.jpeg" />
     <rating>
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme channel="USBB1900004J9" start="20261215023000 +0800" stop="20261215030000 +0800">
-    <title>Angry Birds Toons</title>
-    <desc>Check out Angry Birds Toons compilations! Each compilation has several episodes from your favorite shows !</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_640401472_0_20250103T231844796Z_33_imageprocessorclient-tvplus-linear-5dc4fd45f6-gx6jk.jpeg" />
-    <rating>
-      <value>TV-Y</value>
+      <value>NA</value>
     </rating>
   </programme>
   <programme channel="USBB1900004J9" start="20261215030000 +0800" stop="20261215033000 +0800">
@@ -213514,12 +213494,20 @@
       <value>TV-14</value>
     </rating>
   </programme>
-  <programme channel="USBC3600002EK" start="20261215020000 +0800" stop="20261215030000 +0800">
-    <title>East Coast Empire</title>
-    <desc>A high-energy showcase of the lyricism, boss energy, and culture of the East Coast.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_3489394513_0_20260917T173349637Z_99_imageprocessorclient-tvplus-linear-6b56cc9f55-zhkhs.png" />
+  <programme channel="USBB1900004J9" start="20261215083000 +0800" stop="20261215090000 +0800">
+    <title>Shaun the Sheep</title>
+    <desc>Peace in the valley turns to mayhem in the meadow as Shaun leads flock into all sorts of scrapes and scraps.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_2001149401_0_20251003T172433157Z_75_imageprocessorclient-tvplus-linear-d7c8c765b-xzq4r.jpeg" />
     <rating>
       <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme channel="USBB1900004J9" start="20261215090000 +0800" stop="20261215093000 +0800">
+    <title>Space Yoghurt</title>
+    <desc>Migol, Popodom and Drod face strange space problems and solve them in wacky ways on fun adventures.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_2435206867_0_20260119T220433173Z_65_imageprocessorclient-tvplus-linear-retry-f5c5796cb-9z276.jpeg" />
+    <rating>
+      <value>TV-Y</value>
     </rating>
   </programme>
   <programme channel="USBC3600002EK" start="20261215030000 +0800" stop="20261215040000 +0800">
@@ -213566,6 +213554,14 @@
     <title>Trending Now</title>
     <desc>The hottest hip-hop hits and viral anthems dominating right now.</desc>
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_3487252110_0_20260917T075910118Z_61_imageprocessorclient-tvplus-linear-6b56cc9f55-ffz8d.png" />
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme channel="USBC3600002EK" start="20261215090000 +0800" stop="20261215100000 +0800">
+    <title>Heavy Rotations</title>
+    <desc>The ultimate lineup of current heavy hitters, massive crossover anthems, and undisputed fan favorites back-to-back.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_3489800224_0_20260917T193915630Z_48_imageprocessorclient-tvplus-linear-6b56cc9f55-2bbkr.png" />
     <rating>
       <value>TV-14</value>
     </rating>
